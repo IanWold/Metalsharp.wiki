@@ -4,9 +4,9 @@
 
 New to Metalsharp? Start here.
 
-* [Quickstart](https://github.com/IanWold/Metalsharp/blob/master/Metalsharp.Documentation/quickstart.md) — a tour of the core API.
-* [Create a Website with Metalsharp](https://github.com/IanWold/Metalsharp/blob/master/Metalsharp.Documentation/tutorial-website.md) — build a complete site as a single-file C# app.
-* [Create a Plugin for Metalsharp](https://github.com/IanWold/Metalsharp/blob/master/Metalsharp.Documentation/tutorial-plugin.md) — develop and publish your own plugin.
+* [Quickstart](https://github.com/IanWold/Metalsharp/wiki/Quickstart) — a tour of the core API.
+* [Create a Website with Metalsharp](https://github.com/IanWold/Metalsharp/wiki/Tutorial:-Create-a-Website) — build a complete site as a single-file C# app.
+* [Create a Plugin for Metalsharp](https://github.com/IanWold/Metalsharp/wiki/Tutorial:-Create-a-Plugin) — develop and publish your own plugin.
 
 ## API Reference
 
