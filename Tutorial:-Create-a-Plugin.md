@@ -110,5 +110,3 @@ Sometimes circumstances mean the only practical option is to distribute a compil
 ---
 
 Now you've developed and published your own Metalsharp plugin! Congrats!
-
-Did you notice something odd with this tutorial — a typo, outdated information, or something that could be explained better? [Editing this page](https://github.com/IanWold/Metalsharp/edit/master/Metalsharp.Documentation/tutorial-plugin.md) and submitting a PR would be a great way to contribute to Metalsharp!
