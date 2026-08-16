@@ -247,6 +247,4 @@ Or write it inline as a lambda:
 
 ---
 
-Now you've covered the basics of Metalsharp! Ready for more? [Create a Website with Metalsharp](https://github.com/IanWold/Metalsharp/blob/master/Metalsharp.Documentation/tutorial-website.md) puts all of this together into a complete project.
-
-Noticed a typo, an outdated example, or anything else that could make this clearer? [Editing this page](https://github.com/IanWold/Metalsharp/edit/master/Metalsharp.Documentation/quickstart.md) and submitting a PR is a great way to contribute to Metalsharp!
+Now you've covered the basics of Metalsharp! Ready for more? [Create a Website with Metalsharp](https://github.com/IanWold/Metalsharp/wiki/Tutorial:-Create-a-Website) puts all of this together into a complete project.
