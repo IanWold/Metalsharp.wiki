@@ -1,5 +1,3 @@
-# Create a Website with Metalsharp
-
 This tutorial walks through (almost) all the pieces of Metalsharp you're likely to use in the regular course of building a website. We'll build a small personal site with a homepage, a couple of static pages, and a blog — using nothing but the core Metalsharp library and a single C# file.
 
 We'll write the whole project as a [.NET file-based app](https://learn.microsoft.com/dotnet/core/whats-new/dotnet-10/overview): one `.cs` file, run directly with `dotnet run`, no `.csproj` or solution required. This is a great fit for a static site generator — you get a real, compiled C# program with full IntelliSense and no build ceremony to maintain.
