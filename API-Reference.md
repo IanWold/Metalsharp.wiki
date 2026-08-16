@@ -1,5 +1,3 @@
-# Metalsharp API Documentation
-
 This file is generated from the XML documentation comments in the Metalsharp source. If you notice an inaccuracy here, please fix the corresponding XML comment in the source and regenerate this file, rather than editing it directly.
 
 ## Collections
