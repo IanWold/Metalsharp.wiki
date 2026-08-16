@@ -1,5 +1,3 @@
-# Create a Plugin for Metalsharp
-
 Plugins manipulate files in small, understandable ways, and Metalsharp gets more useful with every plugin the community builds. No matter how simple or complex, developing — and maybe publishing — your own plugin can be a real contribution to the ecosystem. This tutorial walks through developing and publishing a plugin. As an example, we'll build a simplified version of the `Collections` plugin that only acts on input files.
 
 ## Developing the Plugin
