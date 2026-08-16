@@ -1,6 +1,6 @@
 Metalsharp is a C# library for creating static websites, and it aims to be all the good things — easy to use, easy to extend, and light on ceremony. Metalsharp works by reading in your source files and then invoking a series of plugins, each of which manipulates those files in some small way. Metalsharp exposes a [fluent interface](https://en.wikipedia.org/wiki/Fluent_interface), which lets you chain together all the plugins you need in a single expression. If you like that coding style, great — and if you don't, nothing stops you from writing more traditional, imperative code instead.
 
-This quickstart walks through the basics of Metalsharp. [Create a Website with Metalsharp](https://github.com/IanWold/Metalsharp/blob/master/Metalsharp.Documentation/tutorial-website.md) goes into more depth with a practical project.
+This quickstart walks through the basics of Metalsharp. [Create a Website with Metalsharp](https://github.com/IanWold/Metalsharp/wiki/Tutorial:-Create-a-Website) goes into more depth with a practical project.
 
 ## Acquiring Metalsharp
 
