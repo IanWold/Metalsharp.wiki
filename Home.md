@@ -1,5 +1,3 @@
-# Metalsharp Documentation
-
 ## Tutorials
 
 New to Metalsharp? Start here.
