@@ -403,6 +403,4 @@ And your site will be generated in `build`.
 
 Now you're all set — your site is up and running! Congrats!
 
-Did you write something you think could be a useful plugin for others? Consider publishing it — [Create a Plugin for Metalsharp](https://github.com/IanWold/Metalsharp/blob/master/Metalsharp.Documentation/tutorial-plugin.md) explains how to develop and release one of your own.
-
-Did you notice something odd with this tutorial — a typo, outdated information, or something that could be explained better? [Editing this page](https://github.com/IanWold/Metalsharp/edit/master/Metalsharp.Documentation/tutorial-website.md) and submitting a PR would be a great way to contribute to Metalsharp!
+Did you write something you think could be a useful plugin for others? Consider publishing it — [Create a Plugin for Metalsharp](https://github.com/IanWold/Metalsharp/wiki/Tutorial:-Create-a-Plugin) explains how to develop and release one of your own.
